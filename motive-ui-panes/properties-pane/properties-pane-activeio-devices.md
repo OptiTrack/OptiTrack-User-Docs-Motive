@@ -29,7 +29,6 @@ For general information on using and customizing the Properties pane, see the [P
 * [Properties: Force Plates](properties-pane-force-plates.md)
 * [Properties: NI-DAQ](properties-pane-ni-daq.md)
 * [Properties: OptiHub2](properties-pane-optihub2.md)
-* [Properties: eSync2](properties-pane-esync2.md)
 
 {% hint style="info" %}
 **Advanced Settings**
