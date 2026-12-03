@@ -133,6 +133,7 @@
       * [Unreal Editor for Fortnite (UEFN): OptiTrack Plugin for Live Link Hub](plugins/optitrack-unreal-engine-plugin/unreal-engine-optitrack-live-link-plugin/unreal-editor-for-fortnite-uefn-optitrack-plugin-for-live-link-hub.md)
       * [Unreal Engine: Live Link Camera Stream Setup](plugins/optitrack-unreal-engine-plugin/unreal-engine-optitrack-live-link-plugin/unreal-engine-live-link-camera-stream-setup.md)
       * [Live Link Content:  Active Puck Static Meshes](plugins/optitrack-unreal-engine-plugin/unreal-engine-optitrack-live-link-plugin/live-link-content-active-puck-static-meshes.md)
+      * [GPIO Input (ActiveIO)](plugins/optitrack-unreal-engine-plugin/unreal-engine-optitrack-live-link-plugin/gpio-input-activeio.md)
     * [Unreal Engine: MotionBuilder Workflow](plugins/optitrack-unreal-engine-plugin/unreal-engine-motionbuilder-workflow.md)
     * [Unreal Engine: HMD Setup](plugins/optitrack-unreal-engine-plugin/unreal-engine-hmd-setup.md)
     * [Unreal Engine: VCS Inputs](plugins/optitrack-unreal-engine-plugin/unreal-engine-vcs-inputs.md)
