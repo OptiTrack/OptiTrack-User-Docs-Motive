@@ -8,9 +8,10 @@ description: An in-depth look at the properties available for ActiveIO devices.
 
 ActiveIO properties determine how the corresponding ActiveIO device is tracked and provides status information about the device, such as signal strength and battery level. This page covers the properties specific to the following ActiveIO devices:&#x20;
 
-* ActiveIO Puck
-* ActiveIO Wand
-* ActiveIO Square
+* [ActiveIO Tag8](https://docs.optitrack.com/activeio/activeio-hardware/activeio-tag8)
+* [ActiveIO Puck](https://docs.optitrack.com/activeio/activeio-hardware/activeio-puck)
+* [ActiveIO Wand](https://docs.optitrack.com/activeio/activeio-hardware/activeio-wand)
+* [ActiveIO Square](https://docs.optitrack.com/activeio/activeio-hardware/activeio-square)
 * ActiveIO Clips
 
 Select an ActiveIO device in the Devices pane to display the corresponding properties in the [Properties pane](./). These properties can be modified in Live and Edit mode.&#x20;
@@ -277,6 +278,16 @@ This property is available for ActiveIO devices only.&#x20;
 {% endhint %}
 
 </details>
+
+#### Pattern Group Conflict
+
+Pattern Group can be changed manually. When two or more ActiveIO devices share the same Pattern Group, their names in the Active Tag section of the Devices Pane turn a magenta color. In the screenshot below, two Tag8s share Pattern Group 2.
+
+<figure><img src="../../.gitbook/assets/ActiveIO Devices Tag8 Pattern Group Conflict (1).jpg" alt=""><figcaption></figcaption></figure>
+
+To resolve the conflict, change the Pattern Group of one device to a different number. Press the Enter key, and as long as the number entered does not conflict with any other claimed Active Tag device, the magenta color disappears.
+
+<figure><img src="../../.gitbook/assets/ActiveIO Devices Tag8 Pattern Group Conflict Resolved (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ### IMU
 
