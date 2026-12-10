@@ -37,7 +37,7 @@ Ports A (3.3V input sync), C (Isolated Sync In), D (Video Genlock In), E (SMPTE 
 ## The eSync 2
 
 {% hint style="info" %}
-For eSync 2 technical specifications please visit our [eSync 2 Support](https://optitrack.com/support/hardware/esync-2.html) webpage.
+For eSync 2 technical specifications please visit our [eSync 2 Specs](https://www.optitrack.com/accessories/esync-2/specs) webpage.
 {% endhint %}
 
 ## Synchronization Setup
