@@ -7,11 +7,11 @@ metaLinks:
 
 # Unity: HMD Setup
 
-This page provides instructions on setting up the [OptiTrack OpenVR driver](../optitrack-openvr-driver.md) for integrating OptiTrack system with Vive HMDs within SteamVR applications; including Unreal Engine and Unity.
+This page provides instructions on setting up the [OptiTrack OpenVR driver](../optitrack-openvr-driver.md) for integrating OptiTrack system with Vive HMDs within SteamVR applications, including Unreal Engine and Unity.
 
 ## **Overview**
 
-For integrating Vive / Vive Pro / Valve Index HMDs, the **OptiTrack OpenVR Driver** must be used. This driver lets you track the head-mounted display (HMD) and the VR controllers using OptiTrack motion capture system and stream the tracking data from Motive directly into SteamVR. In other words, this will basically override the tracking from the lighthouse stations. The plugin ships as an installer package (MSI) which will set up the driver along with a utility tool for configuring client streaming settings. Once integrated, the streamed tracking data can be used in any application platform that utilizes SteamVR. For tracking of objects other than the HMDs, please read through the [OptiTrack Unity Plugin](./) page for details.
+For integrating Vive / Vive Pro / Valve Index HMDs, you must use the **OptiTrack OpenVR Driver**. This driver lets you track the head-mounted display (HMD) and the VR controllers using OptiTrack motion capture system and stream the tracking data from Motive directly into SteamVR. In other words, this will basically override the tracking from the lighthouse stations. The plugin ships as an installer package (MSI) which will set up the driver along with a utility tool for configuring client streaming settings. Once integrated, the streamed tracking data can be used in any application platform that utilizes SteamVR. For tracking of objects other than the HMDs, please read through the [OptiTrack Unity Plugin](./) page for details.
 
 ### **Supported Systems**
 
@@ -26,10 +26,10 @@ First of all, setup and optimize the motion capture volume as explained in the [
 
 **General Setup Steps**
 
-1. Attach the markers on the HMD
-2. Create a Rigid Body asset
-3. Calibrate the Pivot Point of the Rigid Body
-4. Configure the Rigid Body settings in Motive
+1. Attach the markers on the HMD.
+2. Create a Rigid Body asset.
+3. Calibrate the Pivot Point of the Rigid Body.
+4. Configure the Rigid Body settings in Motive.
 
 ### Place Markers on the HMD
 
@@ -82,13 +82,13 @@ HMDs with passive markers can utilize the [External Pivot Alignment](../../motiv
 #### **Steps**
 
 1. First of all, make sure Motive is configured for tracking [active markers](../../active-classic/active-marker-tracking/).
-2. Open the [Builder pane](../../motive-ui-panes/builder-pane.md) under [View tab](../../motive-ui-panes/toolbar-command-bar.md#view) and click _Rigid Bodies_.
-3. Under the _Type_ drop-down menu, select HMD. This will bring up the options for defining an HMD Rigid Body.
+2. Open the [Builder pane](../../motive-ui-panes/builder-pane.md) under [View tab](../../motive-ui-panes/toolbar-command-bar.md#view) and click Rigid Bodies.
+3. Under the Type dropdown menu, select HMD. This will bring up the options for defining an HMD Rigid Body.
 4. If the selected marker matches one of the Active clips, it will indicate which type of Active Clip is being used.
-5. Under the _Orientation_ drop-down menu, select the desired orientation of the HMD. The orientation used for streaming to Unity is +Z forward and Unreal Engine is +X forward, or you can also specify the expected orientation axis on the client plugin side.
+5. Under the Orientation dropdown menu, select the desired orientation of the HMD. The orientation used for streaming to Unity is +Z forward and Unreal Engine is +X forward, or you can also specify the expected orientation axis on the client plugin side.
 6. Hold the HMD at the center of the tracking volume where all of the active markers are tracked well.
 7. Select the 8 active markers in the [3D viewport](../../motive-ui-panes/viewport.md#perspective-view).
-8. Click _Create_. An HMD Rigid Body will be created from the selected markers and it will initiate the calibration process.
+8. Click Create. An HMD Rigid Body will be created from the selected markers and it will initiate the calibration process.
 9. During calibration, slowly rotate the HMD to collect data samples in different orientations.
 10. Once all necessary samples are collected, the calibrated HMD Rigid Body will be created.
 
@@ -100,7 +100,7 @@ HMDs with passive markers can utilize the [External Pivot Alignment](../../motiv
 
 ### Setup Steps
 
-#### **Download and run the installer**
+#### **Download and Run the Installer**
 
 Download the OpenVR driver from the [downloads](https://optitrack.com/support/downloads?cat=plugin) page. Once downloaded, launch the installer and follow the prompts to set up the driver. On the last window, make sure to select **Launch Configuration Utility** before clicking **Finish**. This will open the Configuration options to setup your HMD with Motive.
 
@@ -110,15 +110,15 @@ You may receive a warning window prior to the installation wizard. To circumvent
 
 ![Windows installation warning](<../../.gitbook/assets/image (1238).png>) ![OptiTrack OpenVR Driver Setup Wizard Window](<../../.gitbook/assets/image (1183).png>)
 
-#### **Open the configuration program**
+#### **Open the Configuration Program**
 
 Once the driver has been successfully installed, launch the configuration utility software (C:\Program Files\OptiTrack\OpenVR Driver\ConfigUtil). Using this tool, you can load and check existing configurations and make changes to the settings as needed. To import current settings, click _Load_ and to save out the changes, click _Save_.
 
-Please make sure you are running this tool with admin privileges; if not, it might not be able to modify the settings properly. If the configuration software detects a running instance of SteamVR through OpenVR, it will be indicated as _Initialized_ at the very top as shown in the image. Please note that when the settings get modified while SteamVR is running, the SteamVR must be restarted to apply the changes.
+Please make sure you are running this tool with admin privileges; if not, it might not be able to modify the settings properly. If the configuration software detects a running instance of SteamVR through OpenVR, it will be indicated as Initialized at the very top as shown in the image. Please note that when the settings get modified while SteamVR is running, the SteamVR must be restarted to apply the changes.
 
 ![](<../../.gitbook/assets/image (180) (1) (1) (1) (12).png>)
 
-#### **Configure connection settings**
+#### **Configure Connection Settings**
 
 First, configure the connection settings so that the driver listens to the Motive server where the tracking data is streamed from. The server address must match the address where Motive is streaming the data to, and the local address must match the IP address of the computer on the network where the driver is installed.
 
@@ -134,7 +134,7 @@ In the HMD section, enable the HMD and input the Rigid Body ID of the HMD. The R
 
 ![](<../../.gitbook/assets/image (34) (1) (1) (1) (3).png>)
 
-#### **Save out the configuration**
+#### **Save Out the Configuration**
 
 Save the configurations by clicking on _Save_. This will modify the set of configurations in the _steamvr.settings_ file in the steam installation directory and they will override the HMD tracking with the tracking data from Motive. If you already had an instance of OpenVR or SteamVR running, restart the application to apply the changes.
 
@@ -144,7 +144,7 @@ Save the configurations by clicking on _Save_. This will modify the set of confi
 The configuration tool basically imports and modifies the contents in the **steamvr.settings** file (C:\Program Files (x86)\Steam\config\steamvr.settings). When needed, the driver related settings can be changed directly from this file also, but it will be easier to configure the settings using the provided configuration tool.
 {% endhint %}
 
-#### **Confirm the setup**
+#### **Confirm the Setup**
 
 Launch SteamVR. If the driver is successfully set up, you should see a tracker icon added to the right of the HMD icon and the HMD will now be using the motion capture system instead of the base stations. Here, please make sure all of the lighthouse base stations are powered off.
 
@@ -156,9 +156,9 @@ Launch SteamVR. If the driver is successfully set up, you should see a tracker i
 **VIVE controllers** are a Beta feature and may not work for every device. Support for this particular feature is limited.
 {% endhint %}
 
-**Setting up the controller (optional)**
+**Setting up the Controller (Optional)**
 
-When needed, the Vive controllers can be configured as well. To do so, open the configuration utility tool while SteamVR is running. At the top of the configuration tool, it should indicate OpenVR status as _Initialized_ and the controllers must be showing up in SteamVR. Then, in the controller sections, enable the controllers, specify the override device using the drop-down menu, and input the corresponding streaming ID of the controller Rigid Bodies in Motive. Once everything has been configured, save the changes and restart SteamVR. When the override is configured properly, SteamVR will have an additional tracker icon per each enabled controller.
+When needed, the Vive controllers can be configured as well. To do so, open the configuration utility tool while SteamVR is running. At the top of the configuration tool, it should indicate OpenVR status as Initialized and the controllers must be showing up in SteamVR. Then, in the controller sections, enable the controllers, specify the override device using the dropdown menu, and input the corresponding streaming ID of the controller Rigid Bodies in Motive. Once everything has been configured, save the changes and restart SteamVR. When the override is configured properly, SteamVR will have an additional tracker icon per each enabled controller.
 
 ![](<../../.gitbook/assets/image (103) (1) (1) (1) (2).png>)
 
@@ -166,11 +166,11 @@ When needed, the Vive controllers can be configured as well. To do so, open the 
 
 Now that the driver is set up, the HMD tracking will be overridden by tracking data from the mocap camera system, and you can integrate HMDs into the game engine through their own VR integration.
 
-### Streaming settings in Motive
+### Streaming Settings in Motive
 
 ![HMD Rigid Body streaming settings in Motive.](<../../.gitbook/assets/image (1325).png>)
 
-First, make sure the streaming settings are configured in Motive for streaming out the data. For more information on streaming in Motive please visit our [Streaming ](../../motive-ui-panes/settings/settings-streaming.md)page:
+First, make sure the streaming settings are configured in Motive for streaming out the data. For more information on streaming in Motive please visit our [Streaming](../../motive-ui-panes/settings/settings-streaming.md) page:
 
 * **Broadcast Frame Data** must be set to _true_.
 * **Local interface** must be set to the desired IP address to stream the tracking data from.
@@ -195,31 +195,31 @@ Starting from Unity version 2019 and above, official support for OpenVR in Unity
 
 **OpenVR Unity XR plugin setup**
 
-1\) Download the OpenVR Unity XR package found on the following [Github page](https://github.com/ValveSoftware/unity-xr-plugin/releases).\
-2\) Download the OptiTrack OpenVR driver found on our website and configure the settings as described in the above [section](unity-hmd-setup.md#setting-up-the-openvr-driver).\
-3\) Open an Unity project\
-4\) \[Unity] Open the package manager from _Window → Package manager_.\
-5\) \[Unity] In the package manager, click on the "+" icon at the top and choose _Add package from tarball_. Then select the downloaded OpenVR Unity XR package.
+1\. Download the OpenVR Unity XR package found on the following [Github page](https://github.com/ValveSoftware/unity-xr-plugin/releases).\
+2\. Download the OptiTrack OpenVR driver found on our website and configure the settings as described in the above [section](unity-hmd-setup.md#setting-up-the-openvr-driver).\
+3\. Open an Unity project\
+4\. **\[Unity]** Open the package manager from _Window → Package manager_.\
+5\. **\[Unity]** In the package manager, click on the "+" icon at the top and choose Add package from tarball. Then select the downloaded OpenVR Unity XR package.
 
 ![](<../../.gitbook/assets/image (1260).png>)
 
-6\) \[Unity] Check to make sure that the OpenVR XR plugin has been installed within your project.
+6\. **\[Unity]** Check to make sure that the OpenVR XR plugin has been installed within your project.
 
 ![](<../../.gitbook/assets/image (1300).png>)
 
-7\) \[Unity] Now, follow the instructions on Unity's [website](https://docs.unity3d.com/Manual/configuring-project-for-xr.html) to configure your project for XR development. Install the XR Plug-in manager which can be found under _Edit → Project Setting → XR Plug-in Management_.
+7\. **\[Unity]** Now, follow the instructions on Unity's [website](https://docs.unity3d.com/Manual/configuring-project-for-xr.html) to configure your project for XR development. Install the XR Plug-in manager which can be found under Edit → Project Setting → XR Plug-in Management.
 
 ![](<../../.gitbook/assets/image (811).png>)
 
-8\) \[Unity] Enable the OpenVR Loader under the list of providers in the XR Plug-in Manager. If OpenVR Loader is not listed in there, make sure the plugin was installed properly from step 5) above.
+8\. **\[Unity]** Enable the OpenVR Loader under the list of providers in the XR Plug-in Manager. If OpenVR Loader is not listed in there, make sure the plugin was installed properly from Step 5 above.
 
 ![](<../../.gitbook/assets/image (1334).png>)
 
-9\) \[Unity] Once the plugin is configured, go to GameObject → XR → Add XR Rig.
+9\. **\[Unity]** Once the plugin is configured, go to GameObject → XR → Add XR Rig.
 
 ![](<../../.gitbook/assets/image (1301).png>)
 
-10\) Play the scene, and make sure the HMD is playing and tracking as well.
+10\. Play the scene, and make sure the HMD is playing and tracking as well.
 
 {% hint style="info" %}
 Please keep in mind that these steps are subject to change from Unity. You can find detailed instruction from the following page: [https://docs.unity3d.com/Manual/configuring-project-for-xr.html](https://docs.unity3d.com/Manual/configuring-project-for-xr.html)
@@ -237,7 +237,7 @@ In Unity version 2018 and earlier, you can enable SteamVR by configuring the pro
 
 This driver is designed for streaming of HMD and controller tracking data only. For streaming tracking data of other Rigid Body objects, use the corresponding plugins, UnrealEngine or Unity, available on our [Downloads](https://optitrack.com/support/downloads?cat=plugin) page. The HMD tracking data will be streamed through the SteamVR using the driver you've installed, and all other tracking data will be streamed through the plugin.
 
-### Aligning world coordinates with the plugin
+### Aligning World Coordinates with the Plugin
 
 **Client Origin**
 
