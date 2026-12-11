@@ -200,7 +200,7 @@ Unity does not include a simple method for retargeting Trained Markersets. Many 
 
 ***
 
-OptiTrack motion capture systems can be used to track head mounted displays (HMD) and integrate the tracking data into Unity for unique VR applications. For instructions on integrating HMD tracking data into Unreal Engine, please refer to the corresponding page [Unity: HMD Setup](unity-hmd-setup.md).
+OptiTrack motion capture systems can be used to track head-mounted displays (HMD) and integrate the tracking data into Unity for unique VR applications. For instructions on integrating HMD tracking data into Unreal Engine, please refer to the corresponding page [Unity: HMD Setup](unity-hmd-setup.md).
 
 {% hint style="info" %}
 **Supported HMDs**
