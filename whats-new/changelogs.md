@@ -10,20 +10,82 @@ description: Motive's changelog history.
 
 <summary>Motive 3.5</summary>
 
+### Motive 3.5.2 Final
+
+#### **Full Feature List** <a href="#text-full-feature-list-0" id="text-full-feature-list-0"></a>
+
+* **ActiveIO**
+  * **As many as 200 Devices** – We now support as many as 200 ActiveIO devices in a system at one time.
+  * **GPIO Configuration** – GPIO configuration properties have been added to Motive, which lets you set the behavior for GPIO ports.
+  * **Firmware Update Feedback** – ActiveIO devices now show the rough percentage of completion when updating firmware.
+  * **Sensor Fusion LED Status** – An LED on ActiveIO devices shows the IMU status. With this change, having a fully sensor-fused device turns this LED blue to signify that the process has been completed.
+  * An error is now displayed in Motive when the maximum number of ActiveIO devices in the system is reached at the current rate and number of BaseStations.
+  * Radios can now listen to channels other than the ones assigned.
+  * Wake on motion is no longer saved to the profile.
+  * Added a warning for BaseStations using incongruent firmware versions.
+* **General**
+  * **USB Driver Update** – This release contains changes to the OptiTrack USB drivers that help run our USB cameras and other devices to a more modern offering.
+  * There are now 16 channels available in the Graph Editor.
+  * Cameras with reconstruction disabled no longer participate in calibration.
+
+#### **Fixes** <a href="#text-fixes-2" id="text-fixes-2"></a>
+
+* **ActiveIO**
+  * Fixed an issue where timeslots were not being evenly distributed across radios and virtual stations.
+  * Fixed an issue where ActiveIO Tags were choosing the same pattern group.
+  * Fixed an issue where Puck custom names were changing the wake-on-motion value.
+  * Fixed an issue where Ignore Advertising System ID wasn’t persisting between Motive sessions.
+  * Fixed an issue where group number sorting in the Devices Pane was not functioning properly with large numbers of ActiveIO devices.
+  * Fixed an issue where having a large number of ActiveIO devices connected makes the count in the Devices pane jump around.
+  * Fixed an issue where system latency was quite high when a large number of ActiveIO devices were connected.
+  * Fixed an issue where, when you set GPIO2 on an ActiveIO Device as “Input-Digital”, its data would show up as GPIO3 on the Graph Pane.
+  * Fixed an issue where the NatNet GPIO descriptions were incorrectly named.
+  * Fixed an issue where the ActiveIO GPIO states would not populate in Motive.
+  * Fixed an issue where GPIO devices would erroneously change their GPIO numbers.
+  * Fixed an issue where NatNet was erroneously streaming out advertising Pucks.
+  * Fixed an issue where NatNet was erroneously reporting tags as not being sensor-fused regardless of actual sensor-fusion status.
+  * Fixed an issue where sensor fusing a large number of Pucks sequentially would cause Motive to break down.
+  * Fixed an issue where duplicate group numbers weren’t being highlighted when in conflict with a sensor-fused Puck saved to the used profile.
+  * Fixed an issue where modifying the rotation offset of an Auto-Paired IMU constraint would cause Motive to crash.
+  * Fixed an issue where changing the ActiveIO input states between Analog and Digital in Motive would not propagate to the ActiveIO device.
+  * Fixed an issue where Active Pattern Group 1 could be erroneously assigned to devices.
+  * Fixed an issue where ActiveIO devices were incorrectly reporting that they had duplicate Pattern Groups when they did not.
+  * Fixed an issue where ActiveIO Pucks were not receiving their own unique Pattern Group when multiple were connected.
+  * Fixed an issue where the log pane erroneously reported Signal Strength errors when there weren’t any.
+  * Fixed an issue where users were unable to change properties of multiple ActiveIO devices at once.
+  * Fixed an issue where the Active Tag table numeric column was not sorting correctly.
+  * Fixed an issue where ActiveIO BaseStations were incorrectly reporting low bandwidth when they first came in.
+  * Fixed an issue where ActiveIO Squares and Wands were not defaulting to Synchronized instead of ActiveIO.
+  * Fixed an issue where ActiveIO devices would occasionally get stuck at 0% while updating firmware.
+  * Fixed an issue where Motive was crashing with multiple Active classic tags.
+* **General**
+  * Fixed an issue where IMU and GPIO were not streaming in Edit Mode.
+  * Fixed an issue where the user was unable to expand the edges in the graph pane menu.
+  * Fixed an issue where the Next Gap feature in the editing tool was not correctly cycling to the next gap.
+  * Fixed an issue where the Motive installer was not overwriting the current Batch Processor version.
+  * Fixed an issue where the Batch Processor’s FBX Binary Exporter was not exporting unlabeled markers.
+  * Fixed an issue where Motive would freeze when running continuous calibration for a while if bumped camera connection was enabled and continuous calibration’s Apply Mode was set to Feed to Continuous Calibration.
+
+#### **Known Issues** <a href="#text-known-issues-5" id="text-known-issues-5"></a>
+
+* **Force Plates** – Force plate data will not be recorded when camera frames are dropped.
+* **Cameras** – Cameras operating in Reference video modes (that is, MJPEG, Grayscale, or Color Video) might not run at a faster frame rate than the cameras in Tracking video modes.
+* **Files** – Take files recorded in Motive versions older than 1.7 might need to be loaded into Motive 2.0 before they're loaded into Motive 3.0.
+
 ### Motive 3.5.1 Final
 
 #### Full Feature List
 
 * **ActiveIO**
-  * **100 Devices Supported** - Added the ability to support as many as 100 ActiveIO tags.
-  * **Tag8 Neo** - Added support for the Tag8 Neo.
-  * **Wake on Motion** - Implemented the ability to enable/disable wake-on-motion functionality for ActiveIO wands and squares, and implemented the ability to set the duration of wake on motion.
+  * **100 Devices Supported** – Added the ability to support as many as 100 ActiveIO tags.
+  * **Tag8 Neo** – Added support for the Tag8 Neo.
+  * **Wake on Motion** – Implemented the ability to enable/disable wake-on-motion functionality for ActiveIO wands and squares, and implemented the ability to set the duration of wake on motion.
   * Added the ability to turn off IMU data.
   * Implemented the ability to change the System ID as well as the ability to ignore the advertising System ID for ActiveIO devices.
   * Added the ability for the log pane to report signal strength and packet error problems.
 * **General**
-  * **Deflection Ratio** - Changed the (.motive) property name for the Deflection Ratio property to be more understandable. This might break loading in older rigid bodies into this version of Motive.
-  * **Filter Hotkeys** - Added customizable filter hotkeys that swap the smoothing frequency.
+  * **Deflection Ratio** – Changed the (.motive) property name for the Deflection Ratio property to be more understandable. This might break loading in older rigid bodies into this version of Motive.
+  * **Filter Hotkeys** – Added customizable filter hotkeys that swap the smoothing frequency.
   * Added a hotkey to enable reverse playback.
   * Added the option to export rigid body quality data (Mean Marker Error).
   * Added the ability to export calibration files for Tracking Bars.
@@ -31,7 +93,7 @@ description: Motive's changelog history.
 #### Fixes
 
 * **ActiveIO**
-  * **Active Pattern Depth** - Fixed an issue where pattern depth did not correctly change from the default on ActiveIO devices.
+  * **Active Pattern Depth** – Fixed an issue where pattern depth did not correctly change from the default on ActiveIO devices.
   * Fixed an issue on the AnchorPuck where the marker states did not work properly.
   * Fixed an issue where legacy takes with Active devices would crash Motive when playing back and streaming.
   * Fixed an issue where BaseStation radios occasionally did not come in properly.
@@ -52,9 +114,9 @@ description: Motive's changelog history.
   * Fixed an issue where the Capture Volume Color Picker incorrectly popped up when changing values in the 3D Views tab.
   * Fixed an issue where the 2D View would stall occasionally when running cameras over a long period of time.
 * **Exporting**
-  * nMotive - Fixed an issue where nMotive would not export Duplex Mode video data.
-  * FBX Export - Fixed an issue where, when exporting FBX with Use Timecode enabled, keyframes were missing from the timeline, which caused incorrect importing into Blender.
-  * CSV Export - Fixed an issue where headers were not being offset correctly in the CSV Export when exporting a .tak with PTP.
+  * nMotive – Fixed an issue where nMotive would not export Duplex Mode video data.
+  * FBX Export – Fixed an issue where, when exporting FBX with Use Timecode enabled, keyframes were missing from the timeline, which caused incorrect importing into Blender.
+  * CSV Export – Fixed an issue where headers were not being offset correctly in the CSV Export when exporting a .tak with PTP.
 * **Other Devices**
   * Fixed an issue on the PrimeX 260 where gain 1 did not apply with the correct value when toggled.
   * Fixed an issue on the PrimeX 120 where image quality would drop when switching to Duplex Mode.
