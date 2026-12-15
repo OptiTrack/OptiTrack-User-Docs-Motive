@@ -134,7 +134,7 @@ If restarting the PC is not possible, use the desktop shortcut to open the app, 
 
 ### Sample App
 
-The Configuration app includes a Sample App on the Tools menu to test and verify tracking results from Motive.&#x20;
+The Configuration App includes a Sample App on the Tools menu to test and verify tracking results from Motive.&#x20;
 
 <figure><img src="../../.gitbook/assets/OpenXR Tools menu - sample app.png" alt="A screenshot of the OptiTrack OpenXR plugin with the Tools menu open, showing where the Sample App is located. "><figcaption></figcaption></figure>
 
