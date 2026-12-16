@@ -11,7 +11,7 @@ metaLinks:
 
 {% embed url="https://vimeo.com/740920341" %}
 
-This page is an introduction showing how to use OptiTrack cameras to set up an LED Wall for Virtual Production. This process is also called In-Camera Virtual Effects or InCam VFX. This is an industry technique used to simulate the background of a film set to make it seem as if the actor is in another location.
+This page is an introduction to using OptiTrack cameras to set up an LED wall for virtual production. This process is also called In-Camera Virtual Effects or InCam VFX. This is an industry technique used to simulate the background of a film set to make it seem as if the actor is in another location.
 
 {% hint style="info" %}
 This tutorial requires Motive 2.3.x, Unreal Engine 4.27, and the [Unreal Engine: OptiTrack Live Link Plugin](../plugins/optitrack-unreal-engine-plugin/unreal-engine-optitrack-live-link-plugin/).
@@ -44,41 +44,40 @@ The Unreal Engine computer will also require an SDI input card with both SDI and
 
 ![Cinema camera example](../.gitbook/assets/UE-ICVFX-CineCamera.png)
 
-You will need a studio video camera with SDI out, timecode in, and genlock in support. Any studio camera with these BNC ports will work, and there are a lot of different options for different budgets. Here are some suggestions:
+You will need a studio video camera with SDI out, timecode in, and genlock in support. Any studio camera with these BNC ports will work. Many options exist for various budgets. Here are two suggestions:
 
 * [Sony PXW-FS7](https://pro.sony/ue_US/products/handheld-camcorders) (What we use internally)
 * [Canon EOS Series](https://www.usa.canon.com/internet/portal/us/home/products/professional-video-solutions/cinema-eos)
-* Etc...
 
-Cameras without these synchronization features can be used, but may look like they are stuttering due to frames not perfectly aligning.
+Cameras without these synchronization features can be used, but they might look like they are stuttering because of frames not perfectly aligning.
 
 #### Camera Movement Device
 
-A camera dolly or other type of mounting system will be needed to move and adjust the camera around your space, so that the movement looks smooth.
+A camera dolly or other type of mounting system is needed to move and adjust the camera around your space, so that the movement looks smooth.
 
 #### **Camera Cage**
 
-Your studio camera should have a cage around it in order to mount objects to the outside of it. You will need to rigidly mount your CinePuck to the outside. We used SmallRig NATO Rail and Clamps for the cage and rigid body mounting fixtures.
+Your studio camera should have a cage around it on which to mount objects. You will need to rigidly mount your CinePuck to the outside. We used SmallRig NATO Rail and Clamps for the cage and rigid body mounting fixtures.
 
 #### **Cables**
 
-You’ll also need a variety of cables to connect from camera back to where the Computers are located. This includes things such as power cables, BNC cables, USB extension cables (optional for powering the CinePuck), etc... These will not all be listed here, since they will depend on the particular setup for your system.
+You need a variety of cables to connect from camera back to where the computers are located. This includes power cables, BNC cables, and USB extension cables (optional for powering the CinePuck). The list of cables you need depends on your particular system setup.
 
 #### **Lens Encoder (Optional)**
 
-Many systems will want a lens encoder in the mix. This is only necessary if you plan on zooming your lens in/out between shoots. We do not use this device in this example for simplicity.
+Many systems call for a lens encoder. You need this only if you plan on zooming your lens in/out between shoots. We do not use one in this example.
 
 ### LED Wall
 
 ![LED wall example](../.gitbook/assets/UE-ICVFX-LED_Wall.png)
 
-In order to run your LED wall, you will need two things an LED Wall and a Video Processor.
+To run your LED wall, you need the LED wall itself and a video processor.
 
-For large walls composed of LED wall subsections you will need an additional video processor and an additional render PC for each wall as well as an SDI splitter. We are using a single LED wall for simplicity.
+For large walls composed of LED wall subsections, you need an additional video processor and an additional render PC for each wall as well as an SDI splitter. We use a single LED wall here.
 
 #### **LED Wall**
 
-The LED Wall portion contains the grid of LED light, the power structure, and ways to connect the panels into a video controller, but does not contain the ability to send an HDMI signal to the wall.
+The LED wall portion contains the grid of LED light, the power structure, and ways to connect the panels into a video controller, but does not contain the ability to send an HDMI signal to the wall.
 
 We used Planar TVF 125 for our video wall, but there are many other options out there depending on your needs.
 
@@ -101,21 +100,19 @@ You will either need a timecode generator AND a genlock generator or a device th
 
 #### **Timecode**
 
-Timecode is for frame alignment. It allows you to synchronize data in post by aligning the timecode values together. (However, it does not guarantee that the cameras expose and the LED wall renders at the same time). There are a variety of different manufactures that will work for timecode generators. Here are some suggestions:
+Timecode is for frame alignment. It lets you synchronize data in post by aligning the timecode values together. (However, it does not guarantee that the cameras expose and the LED wall renders at the same time). Many devices work for timecode generators. Here are some suggestions:
 
 * [Evertz HD9010TM](https://evertz.com/products/HD9010TM)
 * [Tentacle Sync](https://www.tentaclesync.com/)
 * [UltraSync One](https://www.timecodesystems.com/products-home/ultrasync-one-2/)
-* Etc...
 
 #### **Genlock**
 
-Genlock is for frame synchronization. It allows you to synchronize data in real-time by aligning the times when a camera exposes or an LED Wall renders its image. (However, it does not align frame numbers, so one system could be on frame 1 and another on frame 23.) There are a variety of different manufactures that will work for genlock generators. Here are some suggestions:
+Genlock is for frame synchronization. It allows you to synchronize data in real-time by aligning the times when a camera exposes or an LED Wall renders its image. (However, it does not align frame numbers, so one system could be on frame 1 and another on frame 23.) Many devices work for genlock generators. Here are some suggestions:
 
 * [Evertz HD9010TM](https://evertz.com/products/HD9010TM)
 * [BlackMagic Sync Generator](https://www.blackmagicdesign.com/products/miniconverters/techspecs/W-CONM-15)
 * [AJA Gen10](https://www.aja.com/products/gen10)
-* Etc...
 
 #### **Genlock and Timecode Hardware Connections**
 
@@ -171,7 +168,7 @@ There are a lot of hardware devices required, so below is a rough list of requir
 
 * Cinema/Broadcast Camera
 * Camera Lens
-* Camera Movement Device (ex. dolly, camera rails, etc...)
+* Camera Movement Device (such as a dolly or camera rails)
 * Camera Cage
 * Camera power cables
 * BNC Cables (for timecode, SDI, and Genlock)
@@ -534,7 +531,7 @@ An example file for the plane mesh can be found in the Contents folder of the Op
 
 ![Reference objects.](<../.gitbook/assets/Reference Objects2.png>)
 
-The next step would be to add whatever reference scene you want to use for your LED Wall Virtual Production shoot. For example, we just duplicated a few of the color calibrators (see image to the right) included with the sample project, so that we have some objects to visualize in the scene.
+The next step would be to add whatever reference scene you want to use for your LED wall virtual production shoot. For example, we just duplicated a few of the color calibrators (see image to the right) included with the sample project, so that we have some objects to visualize in the scene.
 
 #### Save All
 
