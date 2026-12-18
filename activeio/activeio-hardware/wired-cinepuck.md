@@ -44,6 +44,28 @@ When connected to the OptiTrack system, the Wired CinePuck IMU is shown in the [
 
 <figure><img src="../../.gitbook/assets/IMU Properties and Devices for Wired CinePuck 1 Not paired (1).png" alt="Devices pane in OptiTrack Motive software with an unpaired Wired CinePuck."><figcaption><p>Devices Pane with an unpaired Wired CinePuck.</p></figcaption></figure>
 
+#### Show Connected LEDs in Properties Pane
+
+If the Wired CinePuck's Marker State in the Properties pane is ActiveIO upon startup in Motive, the number of Connected LEDs appears as 12, which is not accurate. The Wired CinePuck has only 11.
+
+<figure><img src="../../.gitbook/assets/Wired CinePuck Properties 01 Startup 12.png" alt="The number of Connected LEDs for the Wired CinePuck showing as 12 in the Properties pane in OptiTrack Motive software." width="432"><figcaption></figcaption></figure>
+
+To show the correct number of Connected LEDs, click the Marker State pulldown menu and select Synchronized.&#x20;
+
+<figure><img src="../../.gitbook/assets/Wired CinePuck Properties 02 Marker State Pulldown.png" alt="The Marker State pulldown menu for the Wired CinePuck Properties pane." width="432"><figcaption></figcaption></figure>
+
+In Synchronized mode, the number of Connected LEDs changes to show how many are working — in this case, all 11. The Connected LEDs property does not represent the number that are visible by cameras in Motive, but rather how many are working.&#x20;
+
+If the Marker State is set to Synchronized upon startup in Motive, the number of Connected LEDs shown is accurate.
+
+<figure><img src="../../.gitbook/assets/Wired CinePuck Properties 03 Synchronized 11.png" alt="The number of Connected LEDs for the Wired CinePuck in Synchronized mode shows as 11 in Motive software&#x27;s Properties pane for the device." width="432"><figcaption></figcaption></figure>
+
+If you want to switch (or switch back) to ActiveIO Marker State, the number of Connected LEDs remains constant.
+
+<figure><img src="../../.gitbook/assets/Wired CinePuck Properties 04 ActiveIO 11.png" alt="The number of Connected LEDs for the Wired CinePuck in ActiveIO mode shows as 11 in Motive software&#x27;s Properties pane for the device." width="432"><figcaption></figcaption></figure>
+
+For more about the functionality of the Properties pane for ActiveIO devices, see [Properties Pane: ActiveIO BaseStation](https://docs.optitrack.com/motive-ui-panes/properties-pane/properties-pane-activeio-basestation) and [Properties Pane: ActiveIO Devices](https://docs.optitrack.com/motive-ui-panes/properties-pane/properties-pane-activeio-devices).
+
 #### Create Rigid Body
 
 To use a Wired CinePuck in Motive, it must be an asset. Please see the [Builder pane](../../motive-ui-panes/builder-pane.md) page for instructions on creating a [rigid body asset](../../motive-ui-panes/builder-pane.md#rigid-body-create), and the [IMU Sensor Fusion](../../motive/imu-sensor-fusion.md) page for instructions on pairing the IMU.&#x20;
