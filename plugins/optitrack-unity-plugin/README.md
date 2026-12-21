@@ -11,7 +11,7 @@ metaLinks:
 
 
 
-The [OptiTrack Unity3D Plugin](https://optitrack.com/support/downloads?cat=plugin) lets you stream real-time Rigid Body, Skeleton, and HMD tracking data from Motive into Unity. Using the streamed data, objects and characters in the scene can be animated. The plugin contents are distributed in _unitypackage_ format, and you can simply load such a file into Unity projects to import its contents. Once imported, included C# scripts can be used for instantiating a client origin and receiving the tracking data. This page focuses on how to set up and use the plugin.
+The [OptiTrack Unity3D Plugin](https://optitrack.com/support/downloads?cat=plugin) lets you stream real-time Rigid Body, Skeleton, and HMD tracking data from Motive into Unity. Using the streamed data, you can animate objects and characters in the scene. The plugin contents are distributed in _unitypackage_ format, and you can simply load a file in that format into Unity projects to import its contents. Once imported, you can use included C# scripts to instantiate a client origin and receive the tracking data. This page focuses on how to set up and use the plugin.
 
 ### **Requirements**
 
@@ -33,7 +33,7 @@ The [OptiTrack Unity3D Plugin](https://optitrack.com/support/downloads?cat=plugi
 
 <img src="../../.gitbook/assets/Settings - Streaming for Unity Plugin.png" alt="Data Streaming settings in Motive." width="491">
 
-From Motive, tracking data can be streamed in real-time, either from a live capture (Live Mode) or recorded data (Edit Mode). Settings are configured in [Application Settings](../../motive-ui-panes/settings/), on the [Streaming Settings](../../motive-ui-panes/settings/settings-streaming.md) tab.&#x20;
+From Motive, tracking data can be streamed in real time, either from a live capture (Live Mode) or recorded data (Edit Mode). Settings are configured in [Application Settings](../../motive-ui-panes/settings/) on the [Streaming Settings](../../motive-ui-panes/settings/settings-streaming.md) tab.&#x20;
 
 **Streaming in Motive**
 
