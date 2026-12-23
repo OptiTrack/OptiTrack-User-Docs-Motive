@@ -46,7 +46,7 @@ When connected to the OptiTrack system, the Wired CinePuck IMU is shown in the [
 
 #### Show Connected LEDs in Properties Pane
 
-If the Wired CinePuck's Marker State in the Properties pane is ActiveIO upon startup in Motive, the number of Connected LEDs appears as 12, which is not accurate. The Wired CinePuck has only 11.
+If the Wired CinePuck's Marker State in the Properties pane is set to ActiveIO when you start Motive, the number of Connected LEDs appears as 12, which is not accurate. The Wired CinePuck has only 11.
 
 <figure><img src="../../.gitbook/assets/Wired CinePuck Properties 01 Startup 12.png" alt="The number of Connected LEDs for the Wired CinePuck showing as 12 in the Properties pane in OptiTrack Motive software." width="432"><figcaption></figcaption></figure>
 
