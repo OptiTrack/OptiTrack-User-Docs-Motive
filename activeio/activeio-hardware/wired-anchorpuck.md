@@ -18,15 +18,15 @@ The Wired AnchorPuck is OptiTrack’s purpose-built ActiveIO tracking tool for v
 
 #### Power
 
-Powered and connected to the camera system through a PoE/PoE+ switch, the Wired AnchorPuck is able to use higher-powered LEDs than a battery-operated Puck. Without a battery to charge, the Wired AnchorPuck is a set-it-and-forget-it device.
+The Wired Anchor Puck is powered and connected to the camera system through a PoE/PoE+ switch, and it's able to use higher-powered LEDs than a battery-operated Puck. Without a battery to charge, the Wired AnchorPuck is a set-it-and-forget-it device.
 
 #### Origin
 
-With a maximum of 12 extended markers that can be attached and placed at specific, non-changing points of reference in the volume, the Wired AnchorPuck is good for [setting origin](../../motive-ui-panes/builder-pane.md#align-to-origin) in your capture volume. It can also be used to make a large rigid body that does not move such as a screen or large display.
+With a maximum of 12 extended markers that can be attached and placed at specific, non-changing points of reference, the Wired AnchorPuck is good for [setting origin](../../motive-ui-panes/builder-pane.md#align-to-origin) in your capture volume. It can also be used to make a large rigid body that does not move, such as a screen or large display.
 
 #### Ease of Use
 
-The Wired AnchorPuck’s settings can be changed directly within Motive software. This lets you quickly reconfigure the Wired AnchorPuck in place whenever needed.&#x20;
+You can change the Wired AnchorPuck’s settings directly within Motive software. This lets you quickly reconfigure the Wired AnchorPuck in place whenever needed.&#x20;
 
 ## Quick Start Guide
 
@@ -44,7 +44,7 @@ The Wired AnchorPuck needs no assembly before use.
 
 ### Mount the Wired AnchorPuck
 
-The Wired AnchorPuck has five mounting options, to accommodate different environments and mounting surfaces.&#x20;
+The Wired AnchorPuck has five mounting options to accommodate different environments and mounting surfaces.&#x20;
 
 {% tabs %}
 {% tab title="Flat Strap  Mount" %}
@@ -96,12 +96,12 @@ The ARRI mount attaches the Wired AnchorPuck to a surfacing using an anodized al
 
 ### Attach the LED Cables
 
-Attach the LED cables (which are sold as optional accessories with the AnchorPuck) to the ports on either side of the Wired AnchorPuck. At least 1 LED cable is required, up to 12 can be attached.&#x20;
+Attach the LED cables (which are sold as optional accessories) to the ports on either side of the Wired AnchorPuck. At least 1 LED cable is required. As many as 12 can be attached.&#x20;
 
 LED cables come in various lengths that can be extended with the optional Extension Cables as needed.&#x20;
 
 {% hint style="info" %}
-In some instances, you might find it more efficient to attach the LEDs prior to mounting the puck, to ensure that all LED cables can reach the location you mount the Wired AnchorPuck.  &#x20;
+In some instances, you might find it more efficient to attach the LEDs prior to mounting the Wired AnchorPuck, to ensure that all LED cables can reach the proposed location.  &#x20;
 {% endhint %}
 
 ### Connect to the Camera Network
@@ -110,13 +110,43 @@ Connect the Wired AnchorPuck to a PoE/PoE+ switch on the camera system network u
 
 ## Wired AnchorPuck in Motive
 
-When connected to the OptiTrack system, the Wired AnchorPuck is shown in the [Devices Pane](../../motive-ui-panes/devices-pane.md). Select it to view its properties in the Properties Pane.&#x20;
+When connected to the OptiTrack system, the Wired AnchorPuck appears in the [Devices pane](../../motive-ui-panes/devices-pane.md). Select it to view its properties in the Properties pane.&#x20;
 
 <figure><img src="../../.gitbook/assets/Wired AnchorPuck Devices Properties Pane Highlight.jpg" alt="Wired AnchorPuck in OptiTrack Motive software Devices Pane and its properties in the Properties Pane"><figcaption></figcaption></figure>
 
-In a calibrated volume, markers attached to the Wired AnchorPuck automatically appear in the Perspective Pane in Motive.
+In a calibrated volume, markers attached to the Wired AnchorPuck automatically appear in the Perspective pane in Motive.
 
 <figure><img src="../../.gitbook/assets/Wired AnchorPuck Perspective Pane 3 Markers.jpg" alt="Three markers attached to the Wired AnchorPuck showing in Motive software&#x27;s Perspective Pane."><figcaption></figcaption></figure>
+
+#### Show Connected LEDs in Properties Pane
+
+When you start Motive, if the Wired AnchorPuck is in Synchronized mode, the Properties pane accurately shows the number of LEDs that are connected between 1 and 12. If the device is in ActiveIO mode or set to Off, however, the number appears by default as 12.&#x20;
+
+<figure><img src="../../.gitbook/assets/Wired AnchorPuck Properties 01b Startup 12 ActiveIO.jpg" alt="The number of Connected LEDs for the Wired AnchorPuck in ActiveIO mode showing as 12 in the Properties pane in OptiTrack Motive software."><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/Wired AnchorPuck Properties 01c Startup 12 Off.jpg" alt="The number of Connected LEDs for the Wired AnchorPuck, set to Off, showing as 12 in the Properties pane in OptiTrack Motive software."><figcaption></figcaption></figure>
+
+If you have fewer than 12 LEDs connected, to show the correct number of LEDs, switch to Synchronized mode and back. To do so, click the Marker State pulldown menu and select Synchronized.&#x20;
+
+<figure><img src="../../.gitbook/assets/Wired AnchorPuck Properties 02 Marker State Pulldown.jpg" alt="The Marker State pulldown menu for the Wired AnchorPuck Properties pane."><figcaption></figcaption></figure>
+
+You'll see the number of Connected LEDs change to show how many are connected — in this case, 3. If you add or remove LEDs while the device is in Synchronized mode, the number displayed changes in real time with your actions.&#x20;
+
+<figure><img src="../../.gitbook/assets/Wired AnchorPUck Properties 03 Synchronized 3.jpg" alt="The number of Connected LEDs for the Wired AnchorPuck in Synchronized mode shows as 3 in Motive software&#x27;s Properties pane for the device."><figcaption></figcaption></figure>
+
+When you return the device to ActiveIO mode or Off, the number of Connected LEDs remains constant. It does not change if you add or remove LEDs. If you add or remove LEDs and want an accurate count (which is 6 in the example below), change to Synchronized mode and then back to ActiveIO.
+
+<figure><img src="../../.gitbook/assets/Wired AnchorPuck Properties 04b ActiveIO 6.jpg" alt="The number of Connected LEDs for the Wired AnchorPuck in ActiveIO mode shows as 3 in Motive software&#x27;s Properties pane for the device."><figcaption></figcaption></figure>
+
+For more about the functionality of the Properties pane for ActiveIO devices, see [Properties Pane: ActiveIO BaseStation](https://docs.optitrack.com/motive-ui-panes/properties-pane/properties-pane-activeio-basestation) and [Properties Pane: ActiveIO Devices](https://docs.optitrack.com/motive-ui-panes/properties-pane/properties-pane-activeio-devices).
+
+#### Whether to Create Rigid Body
+
+Whether to make some or all of the LEDs in a Wired AnchorPuck into a Rigid Body depends on your intended use. If you're using it for continuous calibration or to define or verify the volume's origin, the LEDs can appear in Motive as they are. If you want Motive to track the position and orientation of a large structure such as an LED wall or screen, you can attach as many LEDs as you need (we recommend at least 3 or 4) to that structure then create a Rigid Body from those LEDs. Please see the [Builder pane](../../motive-ui-panes/builder-pane.md) page for instructions on creating a [rigid body asset](../../motive-ui-panes/builder-pane.md#rigid-body-create).&#x20;
+
+Once the Wired AnchorPuck Rigid Body is created, it is available in the [Assets pane](../../motive-ui-panes/assets-pane.md), and its properties are available in the Properties pane.
+
+<figure><img src="../../.gitbook/assets/Wired AnchorPuck Devices Properties Rigid Body.jpg" alt="Wired AnchorPuck in the Assets pane (top) and the Properties pane (bottom)."><figcaption></figcaption></figure>
 
 ## Product Specifications
 
