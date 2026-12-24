@@ -7,48 +7,48 @@ metaLinks:
 
 # Aiming and Focusing
 
-In order to ensure that every camera in a mocap system takes full advantage of its capability, they need to be focused and aimed at the target tracking volume. This page includes detailed instructions on how to adjust the focus and aim of each camera for an optimal motion capture. OptiTrack cameras are focused at infinity by default, which is generally sufficient for common tracking applications. However, we recommend users always double-check the camera view and make sure the captured images are focused when first setting up the system. Obtaining best quality image is very important as 3D data is derived from the captured images.
+To ensure that every camera in a mocap system takes full advantage of its capability, you need to focus and aim each one at the target tracking volume. This page includes detailed instructions on how to adjust the focus and aim of each camera for an optimal motion capture. OptiTrack cameras are focused at infinity by default, which is generally sufficient for common tracking applications. However, we recommend users double-check the camera view and make sure the captured images are focused when setting up the system. Obtaining the best quality image is important because 3D data is derived from the captured images.
 
 ## General Steps
 
 {% embed url="https://www.youtube.com/watch?t=94s&v=aK1cpr6ShPE" %}
 
 1. Make sure that the [camera placement](camera-placement.md) is appropriate for your application.
-2. Pick a camera to adjust the aim and focus.
-3. Set the camera to the raw grayscale video mode (in Motive) and increase the camera exposure to capture the brightest image (These steps are accomplished by the [Aim Assist Button](aiming-and-focusing.md) on featured cameras).
+2. Choose a camera to adjust the aim and focus.
+3. Set the camera to the raw grayscale video mode (in Motive) and increase the camera exposure to capture the brightest image. (These steps are accomplished by the [Aim Assist Button](aiming-and-focusing.md) on featured cameras.)
 4. Place one or more reflective markers in the tracking volume.
 5. Carefully adjust the camera angle while monitoring the Camera Preview so that the desired capture volume is included within the camera coverage.
 6. Within the [Camera Preview](../motive-ui-panes/viewport.md) in Motive, zoom in on one of the markers so that it fills the frame.
-7. Adjust the focus (detailed instruction given below) so that the captured image is resolved as clearly as possible.
+7. Adjust the focus (see detailed instructions below) so that the captured image is resolved as clearly as possible.
 8. Repeat above steps for other cameras in the system.
 
 ## Aim Assist Button
 
-Adjusting aim with a single person can be difficult because the user will have to run back and forth from the camera and the host PC in order to adjust the camera angle and monitor the 2D view at the same time. OptiTrack cameras featuring the Aim Assist button (Prime series and Flex 13) make this aiming process easier. With just one button-click, the user can set the camera to the grayscale mode and the exposure value to its optimal setting for adjusting both aim and focus. Fit the capture volume within the vertical and horizontal range shown by the virtual crosshairs that appear when Aim Assist mode is on. With this feature, the single-user no longer needs to go back to the host PC to choose cameras and change their settings. Settings for Aim Assist buttons are available from [Application Settings](../motive-ui-panes/settings/) pane.
+Adjusting aim with a single person can be difficult because the user must travel back and forth between the camera and the host PC to adjust the camera angle and monitor the 2D view at the same time. OptiTrack cameras featuring the Aim Assist button (Prime series and Flex 13) make this aiming process easier. With one button-click, the user can set the camera to grayscale mode and the exposure value to its optimal setting for adjusting both aim and focus. Fit the capture volume within the vertical and horizontal range shown by the virtual crosshairs that appear when Aim Assist mode is on. With this feature, a single user no longer needs to return to the host PC to choose cameras and change their settings. Settings for Aim Assist buttons are available from [Application Settings](../motive-ui-panes/settings/) pane.
 
 ## Adjusting Aiming
 
 ![Cameras — shows only one side — aimed to cover the main target volume.](<../.gitbook/assets/image (279).png>)
 
-After all the cameras are placed at correct locations, they need to be properly aimed in order to fully utilize their capture coverage. In general, all cameras need to be aimed at the target capture volume where markers will be tracked. While cameras are still attached to the mounting structure, carefully adjust the camera clamp so that the camera field of view (FOV) is directed at the capture region. Refer to 2D camera views from the [Camera Preview](../motive-ui-panes/viewport.md) pane to ensure that each camera view covers the desired capture region.
+After placing all cameras at correct locations, you need to properly aim them to fully utilize their capture coverage. In general, all cameras need to be aimed at the target capture volume where markers will be tracked. While cameras are still attached to the mounting structure, carefully adjust the camera clamp so that the camera field of view (FOV) is directed at the capture region. Refer to 2D camera views from the [Camera Preview](../motive-ui-panes/viewport.md) pane to ensure that each camera view covers the desired capture region.
 
 ![Grayscale camera view.](<../.gitbook/assets/image (654).png>)
 
 ## Adjusting Focus
 
-All OptiTrack cameras (except the Duo 3 and Trio 3 tracking bars) can be re-focused to optimize image clarity at any distance within the tracking range. Change the camera mode to raw grayscale mode and adjust the camera setting, increase exposure and LED setting, to capture the brightest image. Zoom onto one of the reflective markers in the capture volume and check clarity of the image. Then, adjust the camera focus and find the point where the marker image is best resolved. The following images show some examples.
+All OptiTrack cameras (except the Duo 3 and Trio 3 tracking bars) can be refocused to optimize image clarity at any distance within the tracking range. Change the camera mode to raw grayscale and adjust the camera setting, increase exposure and LED setting, to capture the brightest image. Zoom onto one of the reflective markers in the capture volume and check the clarity of the image. Then adjust the camera focus and find the point where the marker image is best resolved. The following images show some examples.
 
 {% hint style="info" %}
 **Auto-zoom using Aim Assist button**
 
-Double-click on the aim assist button to have the software automatically zoom into a single marker near the center of the camera view. This makes the focusing process easier to accomplish for a single person.
+Double-click on the aim assist button to have the software automatically zoom in on a single marker near the center of the camera view. This makes the focusing process easier to accomplish for a single person.
 {% endhint %}
 
-![Out of Focus](<../.gitbook/assets/image (660).png>) ![Moderately Focused](<../.gitbook/assets/image (492) (1).png>) ![In-Focus](<../.gitbook/assets/image (284).png>)
+![Out of focus](<../.gitbook/assets/image (660).png>) ![Moderately focused](<../.gitbook/assets/image (492) (1).png>) ![In focus](<../.gitbook/assets/image (284).png>)
 
 ### How to Change Focus
 
-The descriptions and images in the tabs below cover (left to right) the Primex 41 and PrimeX 22; the PrimeX 120 and PrimeX 260; the Prime 17W and Prime 41; the PrimeX 13 and 13W, and the Prime 13 and 13W; and the SlimX 13.&#x20;
+The descriptions and images in the tabs below cover (left to right) the Primex 41 and PrimeX 22; the PrimeX 120 and PrimeX 260; the Prime 17W and Prime 41; the PrimeX 13 and 13W, and the Prime 13 and 13W; and the SlimX 13. They cover camera focus as well as f-stop, where applicable. (Learn more about [f-stop, aiming and focusing here](../quick-start-guides/quick-start-guide-precision-capture.md#focus-and-aiming).)
 
 {% tabs %}
 {% tab title="PrimeX 41 and 22" %}
