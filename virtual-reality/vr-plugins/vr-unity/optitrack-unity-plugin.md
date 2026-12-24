@@ -69,10 +69,10 @@ Plugin Contents
 
 ### Setting Up the Client Object
 
-In order to receive tracking data from a server application (e.g. Motive), a client object must be set up. The _OptitrackStreamingClient.cs_ script can be attached to any object to stream data relative to that object. Typically, this script is attached to an empty object or loaded in using the "Client - OptiTrack" prefab object in the `Assets/Optitrack/Prefabs` folder.
+In order to receive tracking data from a server application (e.g. Motive), a client object must be set up. The _OptitrackStreamingClient.cs_ script can be attached to any object to stream data relative to that object. Typically, this script is attached to an empty object or loaded in using the Client - OptiTrack prefab object in the `Assets/Optitrack/Prefabs` folder.
 
 * **\[Motive]** In the [Streaming Settings](../../../motive-ui-panes/settings/settings-streaming.md), configure the desired connection settings.
-* **\[Unity]** Under the Prefabs folder, import the "Client - OptiTrack" prefab object into the scene, or attach _OptitrackStreamingClient.cs_ script onto an empty object.
+* **\[Unity]** Under the Prefabs folder, import the Client - OptiTrack prefab object into the scene, or attach _OptitrackStreamingClient.cs_ script onto an empty object.
 * **\[Unity]** In the streaming Client object, configure the connection settings to match the streaming settings in Motive.
 * **Server Address** - IP address of the PC that the server application (Motive) is running on.
 * **Local Address** - Local IP Address of the PC that the client application (Unity) is running on. (Typically, this looks similar to the Server Address except maybe the last digits.)
@@ -118,12 +118,12 @@ By integrating with Unity's animation system, [Mecanim](https://docs.unity3d.com
 
 ![OptiTrack Skeleton Animator script configuration from a character in Unity.](<../../../.gitbook/assets/image (1308).png>)
 
-### Animating Markers, Etc.
+### Animating Markers
 
-1. **\[Unity]** On the OptiTrack Streaming instance, enable the _Draw Markers_, "Draw Cameras", or "Draw Force Plates" setting(s).
+1. **\[Unity]** On the OptiTrack Streaming instance, enable the _Draw Markers_, Draw Cameras, or Draw Force Plates setting(s).
 2. **\[Motive]** Make sure that marker streaming is enabled in Motive if you wish to visualize markers.
 3. **\[Unity]** Make sure the streaming setting is set up correctly, and play the scene.
-4. **\[Unity]** Each marker, camera, or force plate will be drawn in the scene, as shown in the screenshot below. (Note: Only markers will animate.)\\
+4. **\[Unity]** Each marker, camera, or force plate will be drawn in the scene, as shown in the screenshot below. (Note: Only markers will animate.)
 
 ![Skeleton labeled markers drawn in Unity scene.](<../../../.gitbook/assets/image (1270).png>)
 
