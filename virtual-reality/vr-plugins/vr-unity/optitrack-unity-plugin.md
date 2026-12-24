@@ -65,7 +65,7 @@ Plugin Contents
 | Assets/OptiTrack/Scripts | This is the folder that you will mainly use. It contains plugin C# script components that can be imported into Unity objects for receiving streamed data.            |
 | Assets/OptiTrack/Plugins | This folder contains the plugin libraries and header files.                                                                                                          |
 | Assets/OptiTrack/Prefabs | This is the easiest place to get started. This folder contains premade objects for setting up a streaming client, tracking a Rigid Body, and retargeting a skeleton. |
-| Assets/OptiTrack/Scenes  | This folder contains sample Unity scene that includes pre-configured client, Rigid Body, and skeleton objects.                                                       |
+| Assets/OptiTrack/Scenes  | This folder contains sample Unity scene that includes preconfigured client, Rigid Body, and skeleton objects.                                                        |
 
 ### Setting Up the Client Object
 
