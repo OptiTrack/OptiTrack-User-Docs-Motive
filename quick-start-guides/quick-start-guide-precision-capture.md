@@ -7,7 +7,7 @@ metaLinks:
 
 # Quick Start Guide: Precision Capture
 
-With an optimized system setup, motion capture systems are capable of obtaining extremely accurate tracking data from a small to medium sized capture volume. This quick start guide includes general tips and suggestions on precision capture system setups and important cautions to keep in mind. This page also covers some of the precision verification methods in Motive. For more general instructions, please refer to the [Quick Start Guide: Getting Started](quick-start-guide-getting-started.md) or corresponding workflow pages.
+With an optimized system setup, motion capture systems are capable of obtaining extremely accurate tracking data from a small to medium-size capture volume. This quick start guide includes general tips and suggestions on precision capture system setups and important cautions to keep in mind. This page also covers some of the precision verification methods in Motive. For more general instructions, please refer to the [Quick Start Guide: Getting Started](quick-start-guide-getting-started.md) or corresponding workflow pages.
 
 ## Residual Value
 
@@ -49,11 +49,11 @@ For most accurate results, cameras should be perfectly stationary, securely fast
 
 #### **F-stop**
 
-Increase the f-stop higher (smaller aperture) to gain a larger depth of field. Increased depth of field will make the greater portion of the capture volume in-focus and will make measurements more consistent throughout the volume.
+Increase the f-stop (smaller aperture) to gain a larger depth of field. An increased depth of field puts most of the capture volume in focus and makes measurements more consistent throughout the volume. Decrease the f-stop (wider aperture) for a shorter depth of field — in which markers closer to the camera are crisp while ones farther away can be blurry and lose form. Consider the environment, among other factors, when calculating f-stop. A lower f-stop (wider aperture) is good for tracking smaller markers at longer distances or when camera exposure and LED illumination is low. A higher f-stop (smaller aperture) reduces the light reaching the sensor but can be good in settings with a lot of ambient interference (such as sunlight in outdoor settings) so background glare is dimmed and the camera can isolate marker reflections.&#x20;
 
 #### **Aim and Focus**
 
-Especially for close-up captures, camera aim and focus should be adjusted precisely. Aim the cameras towards the center of the capture volume. Optimize the camera focus by zooming into a marker in Motive, and rotating the focus knob on the camera until the smallest marker is captured with clearest image contrast. To zoom in and out from the camera view, place the mouse cursor over the [2D camera preview](../motive-ui-panes/viewport.md) window in Motive and use the mouse-scroll.
+Especially for close-up captures, you should adjust camera aim and focus precisely. Aim the cameras toward the center of the capture volume. Optimize the camera focus by zooming in on a marker in Motive, then rotate the focus knob on the camera until the smallest marker is captured with clearest image contrast. To zoom in and out from the camera view, place the mouse cursor over the [2D camera preview](../motive-ui-panes/viewport.md) window in Motive and use the mouse-scroll.
 
 For more information, please read through the [Aiming and Focusing](../hardware/aiming-and-focusing.md) workflow page.
 
