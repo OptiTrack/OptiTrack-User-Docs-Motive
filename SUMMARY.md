@@ -79,7 +79,7 @@
     * [Data Export: TRC](motive/data-export/data-export-trc.md)
     * [Data Export: USD](motive/data-export/data-export-usd.md)
   * [Data Streaming](motive/data-streaming.md)
-  * [Camera Video Types](motive/camera-video-types.md)
+  * [Camera Video Modes](motive/camera-video-types.md)
   * [Audio Recording](motive/audio-recording.md)
   * [Motive HotKeys](motive/motive-hotkeys.md)
   * [Measurement Probe Kit Guide](motive/measurement-probe-kit-guide.md)

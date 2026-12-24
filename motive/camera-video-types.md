@@ -1,25 +1,25 @@
 ---
-description: An overview of the different video modes available on the OptiTrack cameras.
+description: An overview of the video modes available on the OptiTrack cameras.
 metaLinks:
   alternates:
     - https://app.gitbook.com/s/GaZwzcsVav6zPBRZpapU/motive/camera-video-types
 ---
 
-# Camera Video Types
+# Camera Video Modes
 
 Captured frames are processed differently based on the video mode the camera is set to during recording. Only the configured video mode is recorded and saved in _Take_ files.
 
-## Video Types
+## Video Modes
 
-Video types, or image-processing modes, available in OptiTrack Cameras:
+Video modes, or image-processing modes, available in OptiTrack Cameras:
 
 <div><figure><img src="../.gitbook/assets/image (1373).png" alt="An image taken from an OptiTrack camera in Object mode, with an inset close-up of a single marker. "><figcaption><p>Object mode</p></figcaption></figure> <figure><img src="../.gitbook/assets/image (1365).png" alt="An image taken from an OptiTrack camera in Precision mode, with an inset close-up of a single marker. "><figcaption><p>Precision mode</p></figcaption></figure></div>
 
 <div><figure><img src="../.gitbook/assets/image (945).png" alt="An image taken from an OptiTrack camera in MJPEG mode, with an inset close-up of a single marker. "><figcaption><p>MJPEG mode</p></figcaption></figure> <figure><img src="../.gitbook/assets/image (1390).png" alt="An image taken from an OptiTrack camera in Object mode, with an inset close-up of a single marker. "><figcaption><p>Grayscale mode</p></figcaption></figure></div>
 
-OptiTrack cameras have different image-processing modes, referred to as video types in Motive. Each mode processes captured frames differently at both the camera hardware and software levels.&#x20;
+OptiTrack cameras have different image-processing modes, referred to as video modes in Motive. Each mode processes captured frames differently at both the camera hardware and software levels.&#x20;
 
-The precision of the capture and the required amount of CPU resources will vary depending on the configured video type.
+The precision of the capture and the required amount of CPU resources vary depending on the configured video mode.
 
 The available modes vary some by camera model.&#x20;
 
@@ -31,15 +31,15 @@ The available modes vary some by camera model.&#x20;
 * VersaX 22, 41, and 120&#x20;
 {% endhint %}
 
-The video types are categorized as either **tracking modes** (object mode and precision mode) or **reference modes** (MJPEG and raw grayscale). Only cameras in tracking modes will contribute to the reconstruction of 3D data.
+The video modes are categorized as either **tracking modes** (object mode and precision mode) or **reference modes** (MJPEG and raw grayscale). Only cameras in tracking modes contribute to the reconstruction of 3D data.
 
-To switch between image processing modes, simply right-click on the camera from the [2D camera preview](../motive-ui-panes/viewport.md#cameras-view) pane and select the desired video type.
+To switch between image processing modes, right-click on the camera from the [2D camera preview](../motive-ui-panes/viewport.md#cameras-view) pane and select the desired video mode.
 
 {% hint style="info" %}
-Motive records frames of only the configured video types. Video types of the cameras cannot be switched for recorded _Takes_ in post-processing of captured data.
+Motive records frames of only the configured video modes. Video modes of the cameras cannot be switched for recorded _Takes_ in post-processing of captured data.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/ViewPort Cameras View - change video type 3.3.png" alt="The context menu available from the Cameras viewport in Motive, with the Video Mode option selected and the available video modes displayed: Object; Grayscale; MJPEG; and Duplex. "><figcaption><p>Changing video types from the Camera Preview pane.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Camera 2D Preview Video Mode Pulldown.jpg" alt="The context menu available from the Cameras viewport in Motive, with the Video Mode option selected and the available video modes displayed: Object, Grayscale, MJPEG, and Duplex. "><figcaption><p>The four modes supported in the PrimeX series are Object, Grayscale, MJPEG, and Duplex.</p></figcaption></figure>
 
 ### **Object Mode**
 
@@ -53,19 +53,19 @@ _(Tracking Mode)_ Precision Mode performs on-camera calculations to determine wh
 
 Precision mode provides quality centroid locations but is computationally expensive and network bandwidth intensive. We recommend this mode for low to moderate camera count systems for 3D tracking when Object Mode is unavailable or when using the 0.3 MegaPixel USB cameras.&#x20;
 
-**Supported Camera Models:** Flex series, Tracking Bars, S250e, Slim13e, and Prime 13 series camera models.
+**Supported Camera Models:** Flex series, Tracking Bars, S250e, Slim13e, and Prime 13 series.
 
 {% hint style="info" %}
 Precision mode is not more accurate than object mode. Object mode is the preferred mode for tracking and should be used when available.&#x20;
 {% endhint %}
 
-### **MJPEG grayscale Mode**
+### **MJPEG Grayscale Mode**
 
 _(Reference Mode)_ The MJPEG-compressed grayscale mode captures grayscale frames, compressed on-camera for scalable reference video capabilities. Grayscale images are used only for reference purpose, and processed frames will not contribute to the reconstruction of 3D data. The MJPEG mode can run at full frame rate and be synchronized with tracking cameras and can be exported.&#x20;
 
 **Supported Camera Models:** All camera models.
 
-### **Raw grayscale**
+### **Raw Grayscale**
 
 _(Reference Mode)_ This mode processes full resolution, uncompressed, grayscale images. The grayscale mode is designed to be used only for reference purposes, and processed frames will not contribute to the reconstruction of 3D data. Because of the high bandwidth associated with sending raw grayscale frames, this mode is not fully synchronized with other tracking cameras and will run at lower frame rate. Raw grayscale videos cannot be exported from a recording.&#x20;
 
@@ -77,7 +77,7 @@ This video mode is recommended only for aiming and monitoring the camera views f
 
 _(Tracking and Reference Mode)_ Duplex mode captures in both Object and MJPEG mode, providing reference video and tracking data from the same camera. Duplex mode unlocks more reference viewpoints when needed and supports post production markerless workflows.&#x20;
 
-**Supported Camera Models:** PrimeX 13, 22, 41, and 120, SlimX 22, 41, and 120, and VersaX 22, 41, and 120.
+**Supported Camera Models:** PrimeX 13, 22, 41, and 120; SlimX 22, 41, and 120; and VersaX 22, 41, and 120.
 
 {% hint style="info" %}
 Duplex mode is available with the **Motive:Body** and **Motive:Body-Unlimited** licenses only.&#x20;
@@ -103,9 +103,9 @@ Threshold is an important setting while using Duplex mode, because MJPEG usually
 
 Adjust the [Threshold ](../motive-ui-panes/properties-pane/properties-pane-camera.md#threshold)values in the [Properties pane](../motive-ui-panes/properties-pane/properties-pane-camera.md). We recommend setting the value around 220 – 255.&#x20;
 
-## Switching Video Types
+## Switching Video Modes
 
-You can check and/or change the video type of the selected camera from either the [Devices pane](../motive-ui-panes/devices-pane.md), the  [camera properties](../motive-ui-panes/properties-pane/properties-pane-camera.md), or the [Cameras view](../motive-ui-panes/viewport.md#cameras-view) in the [Viewport](../motive-ui-panes/viewport.md). Hotkeys can also be used to change the video type.
+You can check and/or change the video mode of the selected camera from either the [Devices pane](../motive-ui-panes/devices-pane.md), the  [camera properties](../motive-ui-panes/properties-pane/properties-pane-camera.md), or the [Cameras view](../motive-ui-panes/viewport.md#cameras-view) in the [Viewport](../motive-ui-panes/viewport.md). Hotkeys can also be used to change the video mode.
 
 ### Video Mode Hotkeys
 
@@ -134,28 +134,26 @@ Available video modes may vary for different camera types, and not all modes may
 
 ### From Camera Properties
 
-Select one or more cameras in either the Viewport or the [Devices pane](../motive-ui-panes/devices-pane.md) to view and change settings in the [Properties pane](../motive-ui-panes/properties-pane/), including the video type in the _Video Mode_ section. Use the dropdown list to update the mode on all the selected cameras.&#x20;
+Select one or more cameras in either the Viewport or the [Devices pane](../motive-ui-panes/devices-pane.md) to view and change settings in the [Properties pane](../motive-ui-panes/properties-pane/), including the video mode in the _Video Mode_ section. Use the dropdown list to update the mode on all the selected cameras.&#x20;
 
 * If the selected cameras are not all in the same mode, the Video Mode field will display _mixed_.&#x20;
-* The drop-down menu will only display modes common to all of the selected cameras. Some video types, such as Precision or Duplex mode, are not available on all models.&#x20;
+* The drop-down menu will only display modes common to all of the selected cameras. Some video modes, such as Precision or Duplex mode, are not available on all models.&#x20;
 
-<figure><img src="../.gitbook/assets/Properties - Camera Video Mode Selections.png" alt="A screenshot of the Camera Properties pane in Motive, showing the four Video Modes available: Object; Grayscale, MJPEG, and Duplex."><figcaption><p>Camera properties - Change Video Mode.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Camera Properties Pane Video Mode Pulldown.jpg" alt="A screenshot of the Camera Properties pane in Motive, showing the four Video Modes available: Object, Grayscale, MJPEG, and Duplex."><figcaption><p>The four modes supported in the PrimeX series are Object, Grayscale, MJPEG, and Duplex.</p></figcaption></figure>
 
 ### From Viewports
 
 #### **From Perspective View**
 
-In the Viewport's [Perspective view](../motive-ui-panes/viewport.md#perspective-view), right-click on the selected camera to open the Viewport's context menu. Click _Video Type_ to choose from the available modes.&#x20;
+In the Viewport's [Perspective view](../motive-ui-panes/viewport.md#perspective-view), right-click on the selected camera to open the Viewport's context menu. Click _Video Mode_ to choose from the available modes.&#x20;
 
-<figure><img src="../.gitbook/assets/Screenshot 2025-04-21 102201.png" alt="The context menu from the Motive Perspective View when a camera is selected. The Camera Video Types menu is open with the available types displayed: Object; Grayscale; MJPEG; and Duplex. "><figcaption><p>The Context menu for a selected camera in the Viewport.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Camera Perspective Video Mode Pulldown.jpg" alt="The context menu from the Motive Perspective View when a camera is selected. The Camera Video Types menu is open with the available types displayed: Object, Grayscale, MJPEG, and Duplex. "><figcaption><p>The four video modes supported in the PrimeX series are Object, Grayscale, MJPEG, and Duplex.</p></figcaption></figure>
 
 #### **From Cameras View**
 
-In the Viewport's Cameras view, right-click on the camera you wish to change, then click _Video Type_ to select the new mode.&#x20;
+In the Viewport's Cameras view, right-click on the camera you wish to change, then click _Video Mode_ to select the new mode.&#x20;
 
-![Changing the Video mode from the Cameras view in the Viewport.](<../.gitbook/assets/ViewPort Cameras View - change video type 3.3.png>)
-
-####
+<figure><img src="../.gitbook/assets/Camera 2D Preview Video Mode Pulldown.jpg" alt="The context menu from the Motive Perspective View when a camera is selected. The Camera Video Types menu is open with the available types displayed: Object, Grayscale, MJPEG, and Duplex. "><figcaption><p>The four video modes supported in the PrimeX series are Object, Grayscale, MJPEG, and Duplex.</p></figcaption></figure>
 
 ## Reference Videos
 
