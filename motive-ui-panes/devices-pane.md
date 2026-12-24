@@ -143,9 +143,9 @@ The icon indicates the [video mode](../motive/camera-video-types.md) for each ca
   * **Grayscale:** <img src="../.gitbook/assets/Devices Pane - Grayscale Mode.png" alt="" data-size="line"> Raw grayscale is intended for aiming and monitoring the camera views and diagnosing tracking problems and includes aiming crosshairs by default. Grayscale video cannot be exported.&#x20;
   * **MJPEG:** <img src="../.gitbook/assets/Devices Pane - MJPEG Mode.png" alt="" data-size="line"> A reference mode that captures grayscale frames, compressed on-camera for scalable reference videos. MJPEG videos can be [exported ](../motive/data-export/#reference-video-export)along with overlay information such as markers, rigid bodies, and skeleton data.&#x20;
 
-**Duplex Mode:** Duplex mode captures in both Object and MJPEG mode, providing reference video and tracking data from the same camera. Duplex mode unlocks more reference viewpoints when needed and supports post production markerless workflows.
+**Duplex Mode:** Duplex mode captures in Object as well as MJPEG mode, providing reference video and tracking data from the same camera. Duplex mode unlocks more reference viewpoints when needed and supports post production markerless workflows.
 
-Available video modes may vary for different camera types, and not all modes may be available by clicking the _Mode_ icon in the Devices pane. Find all available modes for the camera model by right-clicking the camera in the [Cameras View](viewport.md#cameras-view) window and selecting _Video Type._
+Available video modes may vary for different camera types, and not all modes may be available by clicking the _Mode_ icon in the Devices pane. Find all available modes for the camera model by right-clicking the camera in the [Cameras View](viewport.md#cameras-view) window and selecting _Video Mode._
 
 {% hint style="success" %}
 Duplex mode is available in the following cameras:
